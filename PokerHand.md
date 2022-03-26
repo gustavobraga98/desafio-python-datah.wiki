@@ -17,7 +17,7 @@ This method returns a string containing the cards at hand formatted in a more "p
 
 ## sort_hand
 ### Description
-This method will break the sting received with the cards at hand and then it will sort it in descending order.E.g "AS 5H 6D 8D JS", will create a matrix (2,5)  
+This method will break the string received with the cards at hand and then it will convert all values to an integer format, and sort it in descending order.E.g "AS 5H 6D 8D JS", will create a matrix (2,5)  
 |14|5|6|8|11|
 |---|---|---|---|---|
 |S|H|D|D|D|S|
@@ -28,6 +28,9 @@ Then:
 |14|11|8|6|5|
 |---|---|---|---|---|
 |S|H|D|D|D|S|
+
+#### Trivia
+It's not important to pair the suits with their respective values, they matter only for knowing if the hand is a Flush, a Straight Flush or a Royal Straight Flush.
 
 ### Attributes
 |Attributes|Type|Description|
@@ -66,7 +69,7 @@ Method responsible for checking if all suits in a hand are equal or not.
 |self.same_suits|Bool|If true it means that all suits in the hand are equal, if False they aren't.|
 
 ## compare_with
-This function altough long can be simplifies as such:  
+This function altough long can be simplified as such:  
 If the categorial point of hand1 is higher than hand 2 then Hand1 wins, otherwise hand1 loses. And if the categorical point of both hands are equal then the program proceeds to find the right method to define wich hand wins
 
 ### Return

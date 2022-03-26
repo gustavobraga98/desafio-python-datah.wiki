@@ -1,4 +1,4 @@
-## Attributes
+# Attributes
 |Attributes|Type|Description|
 |----------|----|-----------|
 |self.dealer|Class|Calls the Dealer Class that will be responsible for playing the game|

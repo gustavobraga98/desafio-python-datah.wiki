@@ -41,7 +41,7 @@ This method is responsible for displaying the actual game in a user-friendly way
 This method receives both poker hands,compare them and finally it returns the result (if the first hand beats the second)  
 Thus:  
 If First Hand beats Second - WIN  
-If Second Hand beats Second - Lose  
+If Second Hand beats First - Lose  
 
 ### Attributes
 |Attributes|Type|Description|

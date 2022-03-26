@@ -22,6 +22,7 @@ This method draws from the self.cardsDeck two hands containing 5 cards each and 
 ### Returns:
 
 |Returned|Type|Description|
+|--------|----|-----------|
 |self.hand1|str|String representing a Poker Hand. (E.g: "2S 3S 4S 5S 6S")|
 |self.hand2|str|String representing a Poker Hand. (E.g: "2S 3S 4S 5S 6S")|
 

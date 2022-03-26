@@ -12,6 +12,7 @@ Dealer Class was created to operate the game after the cards were drawn It is re
 This method draws from the self.cardsDeck two hands containing 5 cards each and returns it as a string.
 
 ### Attributes:
+
 |Attributes|Type|Description|
 |----------|----|-----------|
 |deck|List|Receives a copy of self.cardsDeck and it's used to Dealer Class to drawn cards from. (Resetted every time Dealer drawns a new pair of hands)|

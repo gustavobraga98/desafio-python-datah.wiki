@@ -35,9 +35,10 @@ This function ables the user to input two hands manually and then proceeds to co
 
 ## run_tests
 ### Description:
-This function enables the user to store all wanted hands in a file called "tests.txt" and then the program will output all hands given and check if the result was correct. Hence, Two options are available. 
-1.Displays a user-friendly interface comparing the hands
-2.Displays only if the result given by the program was correct or not
+This function enables the user to store all wanted hands in a file called "tests.txt" and then the program will output all hands given and check if the result was correct. Hence, Two options are available.  
+  
+1.Displays a user-friendly interface comparing the hands  
+2.Displays only if the result given by the program was correct or not  
 ### Attributes
 |Attributes|Type|Description|
 |----------|----|-----------|
@@ -47,7 +48,7 @@ This function enables the user to store all wanted hands in a file called "tests
 |sample|List|receives one line (str) from tests.txt and breaks it into a list [hand1,hand2,result]|
 |self.hand1|str|It's a string representing a hand in Poker. E.g: "2S 4H 5D 5S 7C"|
 |self.hand2|str|It's a string representing a hand in Poker. E.g: "2S 4H 5D 5S 7C"|
-|self.trueResult|str|Either a "WIN" or a "LOSE", it's the true result comparing the hands|
+|self.trueResult|str|Either a "WIN" or a "LOSE", it's the ground truth comparing the hands|
 |self.result|str|Either a "WIN" or a "LOSE". It's the result that the program found.|
 
 ## display_menu:

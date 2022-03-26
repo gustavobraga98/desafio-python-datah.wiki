@@ -3,8 +3,6 @@
 |----------|----|-----------|
 |self.dealer|Class|Calls the Dealer Class that will be responsible for playing the game|
 |self.option|int|Set to None initially, it's responsible for getting the input from the user|
-
-# Returns: None
  
 # Methods
 
@@ -16,8 +14,6 @@ This function as its name stands for, its responsible for cleaning the screen it
 |Attributes|Type|Description|
 |----------|----|-----------|
 |success|int|it's 0 if the command was executed succesfully, else is different than 0|
-
-### Returns: None
 
 ## dealer_draws:
 ### Description:

@@ -1,5 +1,5 @@
 # Description:
-Dealer Class was created to operate the game after the cards were drawn It is responsible for telling if the Hand being compared Wins or Lose. it can aswell generate a pair of hands just like in a real cards's deck
+Dealer Class was created to operate the game after the cards were drawn It is responsible for telling if the Hand being compared Wins or LOSS. it can aswell generate a pair of hands just like in a real cards's deck
 
 # Attributes:
 |Attributes|Type|Description|
